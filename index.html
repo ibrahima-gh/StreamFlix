@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="StreamFlix - Plateforme de streaming de films et séries. Regardez vos films préférés en haute qualité.">
+    <meta name="keywords" content="streaming, films, séries, Netflix, Amazon Prime, HBO">
+    <meta name="author" content="StreamFlix">
+    <title>StreamFlix - Films et Séries en Streaming</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main-content">Aller au contenu principal</a>
+    
+    <header role="banner">
+        <nav role="navigation" aria-label="Navigation principale">
+            <div>
+                <div>
+                    <a href="index.html" aria-label="StreamFlix - Retour à l'accueil">
+                        <img src="images/logo.png" alt="StreamFlix" width="120" height="40">
+                    </a>
+                </div>
+                
+                <ul role="menubar">
+                    <li role="none"><a href="#accueil" role="menuitem" aria-current="page">Accueil</a></li>
+                    <li role="none"><a href="#films" role="menuitem">Films</a></li>
+                    <li role="none"><a href="#series" role="menuitem">Séries</a></li>
+                    <li role="none"><a href="#ma-liste" role="menuitem">Ma Liste</a></li>
+                </ul>
+                
+                <div>
+                    <form role="search" aria-label="Rechercher des films">
+                        <label for="search-input">Rechercher</label>
+                        <input type="search" id="search-input" name="search" placeholder="Rechercher un film..." aria-describedby="search-help">
+                        <button type="submit" aria-label="Lancer la recherche">
+                            <span aria-hidden="true">🔍</span>
+                        </button>
+                    </form>
+                    
+                    <div>
+                        <button aria-label="Menu profil" aria-expanded="false" aria-haspopup="true">
+                            <span aria-hidden="true">👤</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <section role="img" aria-label="Affiche du film Inception">
+            <div>
+                <div>
+                    <h1>Inception</h1>
+                    <div>
+                        <span>2010</span>
+                        <span>2h28</span>
+                        <span aria-label="Note 4.5 sur 5">⭐ 4.5/5</span>
+                        <span>Sci-Fi, Thriller</span>
+                    </div>
+                    <p>
+                        Un voleur qui s'infiltre dans les rêves des autres pour voler leurs secrets découvre qu'il doit réaliser l'impossible : planter une idée plutôt que de la voler.
+                    </p>
+                    <div>
+                        <button aria-label="Lire Inception maintenant">▶️ Lecture</button>
+                        <button aria-label="Plus d'informations sur Inception">ℹ️ Plus d'infos</button>
+                        <button aria-label="Ajouter Inception à ma liste">+ Ma Liste</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <section aria-labelledby="trending-heading">
+                <h2 id="trending-heading">Tendances actuelles</h2>
+                <div role="list" aria-label="Films tendances">
+                    <article role="listitem">
+                        <img src="images/films/darknight.webp" alt="Affiche du film The Dark Knight" width="300" height="450">
+                        <div>
+                            <h3>The Dark Knight</h3>
+                            <div>
+                                <span>2008</span>
+                                <span>2h32</span>
+                                <span aria-label="Note 4.8 sur 5">⭐ 4.8/5</span>
+                            </div>
+                            <p>Action, Crime, Drama</p>
+                            <button aria-label="Lire The Dark Knight">▶️</button>
+                        </div>
+                    </article>
+
+                    <article role="listitem">
+                        <img src="images/films/Interstellar_film_poster.jpg" alt="Affiche du film Interstellar" width="300" height="450">
+                        <div>
+                            <h3>Interstellar</h3>
+                            <div>
+                                <span>2014</span>
+                                <span>2h49</span>
+                                <span aria-label="Note 4.7 sur 5">⭐ 4.7/5</span>
+                            </div>
+                            <p>Sci-Fi, Drama</p>
+                            <button aria-label="Lire Interstellar">▶️</button>
+                        </div>
+                    </article>
+
+                    <article role="listitem">
+                        <img src="images/films/pulp_fiction.jpg" alt="Affiche du film Pulp Fiction" width="300" height="450">
+                        <div>
+                            <h3>Pulp Fiction</h3>
+                            <div>
+                                <span>1994</span>
+                                <span>2h34</span>
+                                <span aria-label="Note 4.6 sur 5">⭐ 4.6/5</span>
+                            </div>
+                            <p>Crime, Drama</p>
+                            <button aria-label="Lire Pulp Fiction">▶️</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section aria-labelledby="recommended-heading">
+                <h2 id="recommended-heading">Recommandés pour vous</h2>
+                <div role="list" aria-label="Films recommandés">
+                    <article role="listitem">
+                        <img src="images/films/inception.webp" alt="Affiche du film Inception" width="300" height="450">
+                        <div>
+                            <h3>Inception</h3>
+                            <div>
+                                <span>2010</span>
+                                <span>2h28</span>
+                                <span aria-label="Note 4.5 sur 5">⭐ 4.5/5</span>
+                            </div>
+                            <p>Sci-Fi, Thriller</p>
+                            <button aria-label="Lire Inception">▶️</button>
+                        </div>
+                    </article>
+
+                    <article role="listitem">
+                        <img src="images/films/matrix.jpeg" alt="Affiche du film The Matrix" width="300" height="450">
+                        <div>
+                            <h3>The Matrix</h3>
+                            <div>
+                                <span>1999</span>
+                                <span>2h16</span>
+                                <span aria-label="Note 4.5 sur 5">⭐ 4.5/5</span>
+                            </div>
+                            <p>Action, Sci-Fi</p>
+                            <button aria-label="Lire The Matrix">▶️</button>
+                        </div>
+                    </article>
+
+                    <article role="listitem">
+                        <img src="images/films/forrest_gump.jpg" alt="Affiche du film Forrest Gump" width="300" height="450">
+                        <div>
+                            <h3>Forrest Gump</h3>
+                            <div>
+                                <span>1994</span>
+                                <span>2h22</span>
+                                <span aria-label="Note 4.4 sur 5">⭐ 4.4/5</span>
+                            </div>
+                            <p>Drama, Romance</p>
+                            <button aria-label="Lire Forrest Gump">▶️</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section aria-labelledby="new-releases-heading">
+                <h2 id="new-releases-heading">Nouveautés</h2>
+                <div role="list" aria-label="Nouveaux films">
+                    <article role="listitem">
+                        <img src="images/films/Interstellar_film_poster.jpg" alt="Affiche du film Interstellar" width="300" height="450">
+                        <div>
+                            <h3>Interstellar</h3>
+                            <div>
+                                <span>2014</span>
+                                <span>2h49</span>
+                                <span aria-label="Note 4.7 sur 5">⭐ 4.7/5</span>
+                            </div>
+                            <p>Sci-Fi, Drama</p>
+                            <button aria-label="Lire Interstellar">▶️</button>
+                        </div>
+                    </article>
+
+                    <article role="listitem">
+                        <img src="images/films/darknight.webp" alt="Affiche du film The Dark Knight" width="300" height="450">
+                        <div>
+                            <h3>The Dark Knight</h3>
+                            <div>
+                                <span>2008</span>
+                                <span>2h32</span>
+                                <span aria-label="Note 4.8 sur 5">⭐ 4.8/5</span>
+                            </div>
+                            <p>Action, Crime, Drama</p>
+                            <button aria-label="Lire The Dark Knight">▶️</button>
+                        </div>
+                    </article>
+
+                    <article role="listitem">
+                        <img src="images/films/inception.webp" alt="Affiche du film Inception" width="300" height="450">
+                        <div>
+                            <h3>Inception</h3>
+                            <div>
+                                <span>2010</span>
+                                <span>2h28</span>
+                                <span aria-label="Note 4.5 sur 5">⭐ 4.5/5</span>
+                            </div>
+                            <p>Sci-Fi, Thriller</p>
+                            <button aria-label="Lire Inception">▶️</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div>
+            <div>
+                <h3>StreamFlix</h3>
+                <p>Votre plateforme de streaming préférée pour films et séries.</p>
+            </div>
+            
+            <div>
+                <h4>Aide</h4>
+                <ul>
+                    <li><a href="#aide">Centre d'aide</a></li>
+                    <li><a href="#contact">Nous contacter</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4>Légal</h4>
+                <ul>
+                    <li><a href="#mentions">Mentions légales</a></li>
+                    <li><a href="#conditions">Conditions d'utilisation</a></li>
+                    <li><a href="#confidentialite">Confidentialité</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4>Suivez-nous</h4>
+                <div>
+                    <a href="#" aria-label="Facebook StreamFlix">📘</a>
+                    <a href="#" aria-label="Twitter StreamFlix">🐦</a>
+                    <a href="#" aria-label="Instagram StreamFlix">📷</a>
+                    <a href="#" aria-label="YouTube StreamFlix">📺</a>
+                </div>
+            </div>
+        </div>
+        
+        <div>
+            <p>&copy; 2024 StreamFlix. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
