@@ -10,45 +10,38 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <a href="#main-content">Aller au contenu principal</a>
-    
-    <header role="banner">
-        <nav role="navigation" aria-label="Navigation principale">
+    <header class="header" role="banner">
+        <nav class="header-nav" role="navigation" aria-label="Navigation principale">
             <div>
-                <div>
-                    <a href="index.html" aria-label="StreamFlix - Retour à l'accueil">
-                        <img src="images/logo.png" alt="StreamFlix" width="120" height="40">
-                    </a>
-                </div>
-                
-                <ul role="menubar">
-                    <li role="none"><a href="#accueil" role="menuitem" aria-current="page">Accueil</a></li>
-                    <li role="none"><a href="#films" role="menuitem">Films</a></li>
-                    <li role="none"><a href="#series" role="menuitem">Séries</a></li>
-                    <li role="none"><a href="#ma-liste" role="menuitem">Ma Liste</a></li>
-                </ul>
-                
-                <div>
-                    <form role="search" aria-label="Rechercher des films">
-                        <label for="search-input">Rechercher</label>
-                        <input type="search" id="search-input" name="search" placeholder="Rechercher un film..." aria-describedby="search-help">
-                        <button type="submit" aria-label="Lancer la recherche">
-                            <span aria-hidden="true">🔍</span>
-                        </button>
-                    </form>
-                    
-                    <div>
-                        <button aria-label="Menu profil" aria-expanded="false" aria-haspopup="true">
-                            <span aria-hidden="true">👤</span>
-                        </button>
-                    </div>
-                </div>
+                <a href="index.html" aria-label="StreamFlix - Retour à l'accueil">
+                    <img src="images/logo.png" alt="StreamFlix" width="120" height="40">
+                </a>
             </div>
+            
+            <ul class="header-nav-list" role="menubar">
+                <li role="none"><a href="#films" role="menuitem">Films</a></li>
+                <li role="none"><a href="#series" role="menuitem">Séries</a></li>
+            </ul>
+            
+            <form class="header-nav-form-search" role="search" aria-label="Rechercher des films">
+                <!-- <label for="search-input">Rechercher</label> -->
+                <input class="header-nav-form-search-input" type="search" id="search-input" name="search" placeholder="Rechercher un film..." aria-describedby="search-help">
+                <button class="header-nav-form-search-button" type="submit" aria-label="Lancer la recherche">
+                    <span aria-hidden="true">🔍</span>
+                </button>
+            </form>
         </nav>
+        <form class="header-nav-form-search-mobile" role="search" aria-label="Rechercher des films">
+            <!-- <label for="search-input">Rechercher</label> -->
+            <input class="header-nav-form-search-input" type="search" id="search-input" name="search" placeholder="Rechercher un film..." aria-describedby="search-help">
+            <button class="header-nav-form-search-button" type="submit" aria-label="Lancer la recherche">
+                <span aria-hidden="true">🔍</span>
+            </button>
+        </form>
     </header>
 
     <main id="main-content" role="main">
-        <section role="img" aria-label="Affiche du film Inception">
+        <!-- <section role="img" aria-label="Affiche du film Inception">
             <div>
                 <div>
                     <h1>Inception</h1>
@@ -68,17 +61,17 @@
                     </div>
                 </div>
             </div>
-        </section>
+        </section> -->
 
-        <section>
-            <section aria-labelledby="trending-heading">
-                <h2 id="trending-heading">Tendances actuelles</h2>
-                <div role="list" aria-label="Films tendances">
-                    <article role="listitem">
-                        <img src="images/films/darknight.webp" alt="Affiche du film The Dark Knight" width="300" height="450">
-                        <div>
-                            <h3>The Dark Knight</h3>
-                            <div>
+        <section class="main-content-container">
+            <section class="heading" aria-labelledby="trending-heading">
+                <h2 id="heading">Tendances actuelles</h2>
+                <div class="heading-list" role="list" aria-label="Films tendances">
+                    <article class="heading-list-item" role="listitem">
+                        <img  src="images/films/darknight.webp" alt="Affiche du film The Dark Knight">
+                        <div class="heading-list-item-content">
+                            <!-- <h3>The Dark Knight</h3> -->
+                            <div class="heading-list-item-content-div">
                                 <span>2008</span>
                                 <span>2h32</span>
                                 <span aria-label="Note 4.8 sur 5">⭐ 4.8/5</span>
@@ -88,11 +81,11 @@
                         </div>
                     </article>
 
-                    <article role="listitem">
-                        <img src="images/films/Interstellar_film_poster.jpg" alt="Affiche du film Interstellar" width="300" height="450">
-                        <div>
-                            <h3>Interstellar</h3>
-                            <div>
+                    <article class="heading-list-item" role="listitem">
+                        <img src="images/films/Interstellar_film_poster.jpg" alt="Affiche du film Interstellar">
+                        <div class="heading-list-item-content">
+                            <!-- <h3>Interstellar</h3> -->
+                            <div class="heading-list-item-content-div">
                                 <span>2014</span>
                                 <span>2h49</span>
                                 <span aria-label="Note 4.7 sur 5">⭐ 4.7/5</span>
@@ -102,11 +95,11 @@
                         </div>
                     </article>
 
-                    <article role="listitem">
-                        <img src="images/films/pulp_fiction.jpg" alt="Affiche du film Pulp Fiction" width="300" height="450">
-                        <div>
-                            <h3>Pulp Fiction</h3>
-                            <div>
+                    <article class="heading-list-item" role="listitem">
+                        <img src="images/films/pulp_fiction.jpg" alt="Affiche du film Pulp Fiction">
+                        <div class="heading-list-item-content">
+                            <!-- <h3>Pulp Fiction</h3> -->
+                            <div class="heading-list-item-content-div">
                                 <span>1994</span>
                                 <span>2h34</span>
                                 <span aria-label="Note 4.6 sur 5">⭐ 4.6/5</span>
@@ -118,14 +111,14 @@
                 </div>
             </section>
 
-            <section aria-labelledby="recommended-heading">
+            <section class="heading" aria-labelledby="recommended-heading">
                 <h2 id="recommended-heading">Recommandés pour vous</h2>
-                <div role="list" aria-label="Films recommandés">
-                    <article role="listitem">
-                        <img src="images/films/inception.webp" alt="Affiche du film Inception" width="300" height="450">
-                        <div>
-                            <h3>Inception</h3>
-                            <div>
+                <div class="heading-list" role="list" aria-label="Films recommandés">
+                    <article class="heading-list-item" role="listitem">
+                        <img src="images/films/inception.webp" alt="Affiche du film Inception">
+                        <div class="heading-list-item-content">
+                            <!-- <h3>Inception</h3> -->
+                            <div class="heading-list-item-content-div">
                                 <span>2010</span>
                                 <span>2h28</span>
                                 <span aria-label="Note 4.5 sur 5">⭐ 4.5/5</span>
@@ -135,11 +128,11 @@
                         </div>
                     </article>
 
-                    <article role="listitem">
-                        <img src="images/films/matrix.jpeg" alt="Affiche du film The Matrix" width="300" height="450">
-                        <div>
-                            <h3>The Matrix</h3>
-                            <div>
+                    <article class="heading-list-item" role="listitem">
+                        <img src="images/films/matrix.jpeg" alt="Affiche du film The Matrix">
+                        <div class="heading-list-item-content">
+                            <!-- <h3>The Matrix</h3> -->
+                            <div class="heading-list-item-content-div">
                                 <span>1999</span>
                                 <span>2h16</span>
                                 <span aria-label="Note 4.5 sur 5">⭐ 4.5/5</span>
@@ -149,11 +142,11 @@
                         </div>
                     </article>
 
-                    <article role="listitem">
-                        <img src="images/films/forrest_gump.jpg" alt="Affiche du film Forrest Gump" width="300" height="450">
-                        <div>
-                            <h3>Forrest Gump</h3>
-                            <div>
+                    <article class="heading-list-item" role="listitem">
+                        <img src="images/films/forrest_gump.jpg" alt="Affiche du film Forrest Gump">
+                        <div class="heading-list-item-content">
+                            <!-- <h3>Forrest Gump</h3> -->
+                            <div class="heading-list-item-content-div">
                                 <span>1994</span>
                                 <span>2h22</span>
                                 <span aria-label="Note 4.4 sur 5">⭐ 4.4/5</span>
@@ -165,14 +158,14 @@
                 </div>
             </section>
 
-            <section aria-labelledby="new-releases-heading">
-                <h2 id="new-releases-heading">Nouveautés</h2>
-                <div role="list" aria-label="Nouveaux films">
-                    <article role="listitem">
-                        <img src="images/films/Interstellar_film_poster.jpg" alt="Affiche du film Interstellar" width="300" height="450">
-                        <div>
-                            <h3>Interstellar</h3>
-                            <div>
+            <section class="heading" aria-labelledby="new-releases-heading">
+                <h2 id="heading">Nouveautés</h2>
+                <div class="heading-list" role="list" aria-label="Nouveaux films">
+                    <article class="heading-list-item" role="listitem">
+                        <img src="images/films/Interstellar_film_poster.jpg" alt="Affiche du film Interstellar">
+                        <div class="heading-list-item-content">
+                            <!-- <h3>Interstellar</h3> -->
+                            <div class="heading-list-item-content-div">
                                 <span>2014</span>
                                 <span>2h49</span>
                                 <span aria-label="Note 4.7 sur 5">⭐ 4.7/5</span>
@@ -182,11 +175,11 @@
                         </div>
                     </article>
 
-                    <article role="listitem">
-                        <img src="images/films/darknight.webp" alt="Affiche du film The Dark Knight" width="300" height="450">
-                        <div>
-                            <h3>The Dark Knight</h3>
-                            <div>
+                    <article class="heading-list-item" role="listitem">
+                        <img src="images/films/darknight.webp" alt="Affiche du film The Dark Knight">
+                        <div class="heading-list-item-content">
+                            <!-- <h3>The Dark Knight</h3> -->
+                            <div class="heading-list-item-content-div">
                                 <span>2008</span>
                                 <span>2h32</span>
                                 <span aria-label="Note 4.8 sur 5">⭐ 4.8/5</span>
@@ -196,11 +189,11 @@
                         </div>
                     </article>
 
-                    <article role="listitem">
-                        <img src="images/films/inception.webp" alt="Affiche du film Inception" width="300" height="450">
-                        <div>
-                            <h3>Inception</h3>
-                            <div>
+                    <article class="heading-list-item" role="listitem">
+                        <img src="images/films/inception.webp" alt="Affiche du film Inception">
+                        <div class="heading-list-item-content">
+                            <!-- <h3>Inception</h3> -->
+                            <div class="heading-list-item-content-div">
                                 <span>2010</span>
                                 <span>2h28</span>
                                 <span aria-label="Note 4.5 sur 5">⭐ 4.5/5</span>
@@ -214,45 +207,35 @@
         </section>
     </main>
 
-    <footer role="contentinfo">
-        <div>
-            <div>
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-content-item">
                 <h3>StreamFlix</h3>
                 <p>Votre plateforme de streaming préférée pour films et séries.</p>
             </div>
             
             <div>
-                <h4>Aide</h4>
-                <ul>
-                    <li><a href="#aide">Centre d'aide</a></li>
-                    <li><a href="#contact">Nous contacter</a></li>
-                    <li><a href="#faq">FAQ</a></li>
+                <!-- <h4>Légal</h4> -->
+                <ul class="footer-content-list" role="list" aria-label="Légal">
+                    <li><a class="footer-content-list-item" href="#confidentialite">Confidentialité</a></li>
+                    <li><a class="footer-content-list-item" href="#mentions">Mentions légales</a></li>
+                    <!-- <li><a class="footer-content-list-item" href="#contact">Contact</a></li> -->
                 </ul>
             </div>
             
             <div>
-                <h4>Légal</h4>
-                <ul>
-                    <li><a href="#mentions">Mentions légales</a></li>
-                    <li><a href="#conditions">Conditions d'utilisation</a></li>
-                    <li><a href="#confidentialite">Confidentialité</a></li>
-                </ul>
-            </div>
-            
-            <div>
-                <h4>Suivez-nous</h4>
-                <div>
-                    <a href="#" aria-label="Facebook StreamFlix">📘</a>
-                    <a href="#" aria-label="Twitter StreamFlix">🐦</a>
-                    <a href="#" aria-label="Instagram StreamFlix">📷</a>
-                    <a href="#" aria-label="YouTube StreamFlix">📺</a>
+                <!-- <h4>Suivez-nous</h4> -->
+                <div class="footer-content-list" role="list" aria-label="Suivez-nous">
+                    <a class="footer-content-list-item" href="#" aria-label="Facebook StreamFlix">Facebook</a>
+                    <a class="footer-content-list-item" href="#" aria-label="Twitter StreamFlix">Twitter</a>
+                    <a class="footer-content-list-item" href="#" aria-label="Instagram StreamFlix">Instagram</a>
                 </div>
             </div>
         </div>
         
-        <div>
-            <p>&copy; 2024 StreamFlix. Tous droits réservés.</p>
-        </div>
+        <!-- <div>
+            <p>&copy; 2025 StreamFlix. Aucun droits réservés.</p>
+        </div> -->
     </footer>
 
     <script src="js/script.js"></script>
